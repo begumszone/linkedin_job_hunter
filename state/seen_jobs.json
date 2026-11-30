@@ -17760,6 +17760,10 @@
       "first_seen": "2026-11-30T09:03:19+00:00",
       "title": "Finance Business Partner"
     },
+    "4494515809": {
+      "first_seen": "2026-11-30T12:47:55+00:00",
+      "title": "Marka İletişim Uzmanı"
+    },
     "4494516132": {
       "first_seen": "2026-11-30T09:33:35+00:00",
       "title": "Sosyal Medya Pazarlama"
@@ -17767,6 +17771,10 @@
     "4494517183": {
       "first_seen": "2026-11-30T07:19:38+00:00",
       "title": "IT Uzmanı"
+    },
+    "4494517907": {
+      "first_seen": "2026-11-30T12:47:55+00:00",
+      "title": "Marketing Manager - Neuromodulation"
     },
     "4494519166": {
       "first_seen": "2026-11-30T08:10:12+00:00",
@@ -17779,6 +17787,18 @@
     "4494523641": {
       "first_seen": "2026-11-30T11:48:57+00:00",
       "title": "Tank ve Zırhlı Araçlar Teknik Yönetim Sistem Mühendisi"
+    },
+    "4494525817": {
+      "first_seen": "2026-11-30T12:47:55+00:00",
+      "title": "Marketing Manager"
+    },
+    "4494533560": {
+      "first_seen": "2026-11-30T12:47:55+00:00",
+      "title": "Pazarlama Sorumlusu"
+    },
+    "4494538143": {
+      "first_seen": "2026-11-30T12:47:55+00:00",
+      "title": "Performance Marketing Specialist"
     },
     "4494621863": {
       "first_seen": "2026-11-25T12:36:41+00:00",
@@ -18005,5 +18025,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-11-30T12:32:19+00:00"
+  "updated_at": "2026-11-30T12:47:55+00:00"
 }
