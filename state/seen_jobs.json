@@ -18024,6 +18024,10 @@
       "first_seen": "2026-12-01T09:33:11+00:00",
       "title": "Loyalty Marketing Coordinator"
     },
+    "4494824540": {
+      "first_seen": "2026-12-01T11:23:15+00:00",
+      "title": "AVIONICS SYSTEMS ENGINEER"
+    },
     "4494827353": {
       "first_seen": "2026-12-01T09:16:58+00:00",
       "title": "Finansal Danışman"
@@ -18044,9 +18048,17 @@
       "first_seen": "2026-12-01T09:33:11+00:00",
       "title": "Digital Marketing Specialist (Performance Marketing)"
     },
+    "4494834467": {
+      "first_seen": "2026-12-01T11:23:15+00:00",
+      "title": "Senior IT Specialist (Server, Network, Security)"
+    },
     "4494835254": {
       "first_seen": "2026-12-01T11:03:16+00:00",
       "title": "Finans Uzmanı"
+    },
+    "4494840040": {
+      "first_seen": "2026-12-01T11:23:15+00:00",
+      "title": "Muhasebe ve Finansal Süreç Uzmanı"
     },
     "4494905569": {
       "first_seen": "2026-11-25T13:06:22+00:00",
@@ -18321,5 +18333,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-12-01T11:03:16+00:00"
+  "updated_at": "2026-12-01T11:23:15+00:00"
 }
