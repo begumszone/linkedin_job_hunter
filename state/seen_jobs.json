@@ -18108,6 +18108,10 @@
       "first_seen": "2026-12-01T11:49:15+00:00",
       "title": "Marka Uzmanı"
     },
+    "4494850989": {
+      "first_seen": "2026-12-01T14:50:39+00:00",
+      "title": "Sistem Mühendisi – Bulut Platform Teknolojileri"
+    },
     "4494852859": {
       "first_seen": "2026-12-01T13:18:27+00:00",
       "title": "Satış ve Pazarlama Uzmanı (Yurt İçi)"
@@ -18116,6 +18120,10 @@
       "first_seen": "2026-12-01T13:35:11+00:00",
       "title": "Finansal Kontrol Uzmanı (Endüstriyel)"
     },
+    "4494853973": {
+      "first_seen": "2026-12-01T14:50:39+00:00",
+      "title": "Influencer Marketing Specialist"
+    },
     "4494855761": {
       "first_seen": "2026-12-01T13:35:11+00:00",
       "title": "Corporate Loan Decision Support Systems Reporting and Portfolio Management Specialist"
@@ -18123,6 +18131,22 @@
     "4494859349": {
       "first_seen": "2026-12-01T13:35:11+00:00",
       "title": "Finance Manager"
+    },
+    "4494859618": {
+      "first_seen": "2026-12-01T14:50:39+00:00",
+      "title": "Finansal Danışman"
+    },
+    "4494861558": {
+      "first_seen": "2026-12-01T14:50:39+00:00",
+      "title": "DevOps Engineer (Sistem Mühendisi)"
+    },
+    "4494871006": {
+      "first_seen": "2026-12-01T14:50:39+00:00",
+      "title": "Marketing Manager"
+    },
+    "4494872091": {
+      "first_seen": "2026-12-01T14:50:39+00:00",
+      "title": "Coğrafi Bilgi Sistemleri (CBS) Uzmanı"
     },
     "4494905569": {
       "first_seen": "2026-11-25T13:06:22+00:00",
@@ -18417,5 +18441,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-12-01T14:32:35+00:00"
+  "updated_at": "2026-12-01T14:50:39+00:00"
 }
