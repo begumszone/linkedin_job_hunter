@@ -3728,6 +3728,10 @@
       "first_seen": "2026-09-28T09:50:43+00:00",
       "title": "Satış ve Pazarlama Uzmanı"
     },
+    "4467355936": {
+      "first_seen": "2026-12-14T06:32:44+00:00",
+      "title": "SOSYAL MEDYA VE PAZARLAMA UZMANI"
+    },
     "4467360285": {
       "first_seen": "2026-09-21T06:49:09+00:00",
       "title": "Satış ve Pazarlama Uzmanı"
@@ -20324,9 +20328,17 @@
       "first_seen": "2026-12-14T04:32:23+00:00",
       "title": "Satış ve Pazarlama Temsilcisi"
     },
+    "4499931880": {
+      "first_seen": "2026-12-14T06:32:44+00:00",
+      "title": "Kurumsal İletişim ve Sosyal Medya Uzmanı"
+    },
     "4499943288": {
       "first_seen": "2026-12-14T05:17:41+00:00",
       "title": "Elektro-Optik Sistemler Proje Mühendisi"
+    },
+    "4499953149": {
+      "first_seen": "2026-12-14T06:32:44+00:00",
+      "title": "Satış ve Pazarlama Uzmanı (Yurt İçi)"
     },
     "4500004948": {
       "first_seen": "2026-12-08T18:03:43+00:00",
@@ -20553,5 +20565,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-12-14T06:18:20+00:00"
+  "updated_at": "2026-12-14T06:32:44+00:00"
 }
