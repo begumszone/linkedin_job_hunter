@@ -884,6 +884,10 @@
       "first_seen": "2026-09-12T09:18:51+00:00",
       "title": "Marketing Artist (Motion Designer)"
     },
+    "4454181500": {
+      "first_seen": "2026-12-16T07:03:58+00:00",
+      "title": "Performance Marketing Executive"
+    },
     "4454258086": {
       "first_seen": "2026-09-14T18:49:42+00:00",
       "title": "Lead Reporting Analyst"
@@ -20856,9 +20860,17 @@
       "first_seen": "2026-12-14T11:49:24+00:00",
       "title": "VMware Infrastructure Architect (Azure VMware Solution / AVS)"
     },
+    "4501110914": {
+      "first_seen": "2026-12-16T07:03:58+00:00",
+      "title": "Uzman Finansal Danışman"
+    },
     "4501119455": {
       "first_seen": "2026-12-16T06:32:39+00:00",
       "title": "Mass Segment Marketing and Strategy Management Specialist"
+    },
+    "4501123474": {
+      "first_seen": "2026-12-16T07:03:58+00:00",
+      "title": "Finans Uzmanı"
     },
     "4501226156": {
       "first_seen": "2026-12-14T13:32:12+00:00",
@@ -20927,6 +20939,10 @@
     "4501864608": {
       "first_seen": "2026-12-16T05:03:16+00:00",
       "title": "Senior Systems Engineer - (Infrastructure / Cloud / Data Centre)"
+    },
+    "4501891478": {
+      "first_seen": "2026-12-16T07:03:58+00:00",
+      "title": "Digital Marketing Specialist"
     },
     "4501920842": {
       "first_seen": "2026-12-14T07:19:48+00:00",
@@ -21009,5 +21025,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-12-16T06:47:05+00:00"
+  "updated_at": "2026-12-16T07:03:59+00:00"
 }
