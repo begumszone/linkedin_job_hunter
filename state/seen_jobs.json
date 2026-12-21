@@ -21656,6 +21656,10 @@
       "first_seen": "2026-12-21T09:25:05+00:00",
       "title": "Kurumsal İletişim Ekip Lideri"
     },
+    "4502863785": {
+      "first_seen": "2026-12-21T11:25:47+00:00",
+      "title": "Sosyal Medya ve Dijital İletişim Uzmanı"
+    },
     "4502863847": {
       "first_seen": "2026-12-21T10:51:25+00:00",
       "title": "Pazarlama Lideri"
@@ -21668,9 +21672,21 @@
       "first_seen": "2026-12-21T11:03:53+00:00",
       "title": "Dijital Satış ve Pazarlama Uzmanı"
     },
+    "4502867872": {
+      "first_seen": "2026-12-21T11:25:47+00:00",
+      "title": "Tarım ve Ekosistem Bankacılığı – Dijital Satış ve Pazarlama Uzmanı/Yetkilisi"
+    },
     "4502869526": {
       "first_seen": "2026-12-21T10:51:25+00:00",
       "title": "Marketing Artist"
+    },
+    "4502872275": {
+      "first_seen": "2026-12-21T11:25:47+00:00",
+      "title": "Dijital Pazarlama Staj Simülasyon Programı"
+    },
+    "4502875429": {
+      "first_seen": "2026-12-21T11:25:47+00:00",
+      "title": "Finans Yöneticisi"
     },
     "4502880035": {
       "first_seen": "2026-12-21T10:20:16+00:00",
@@ -21909,5 +21925,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-12-21T11:03:53+00:00"
+  "updated_at": "2026-12-21T11:25:48+00:00"
 }
