@@ -21720,6 +21720,14 @@
       "first_seen": "2026-12-21T14:03:28+00:00",
       "title": "Finance Supervisor"
     },
+    "4502889356": {
+      "first_seen": "2026-12-21T15:02:51+00:00",
+      "title": "Senior Performance Marketing Executive"
+    },
+    "4502890765": {
+      "first_seen": "2026-12-21T15:02:51+00:00",
+      "title": "Online Satış ve Pazarlama Uzmanı"
+    },
     "4502892342": {
       "first_seen": "2026-12-21T13:19:25+00:00",
       "title": "Ataşehir Şube Finansal Danışman"
@@ -21787,6 +21795,10 @@
     "4503101061": {
       "first_seen": "2026-12-21T14:03:28+00:00",
       "title": "Embedded Security & Firmware Engineer (STM32 / Linux / MCUboot)"
+    },
+    "4503104056": {
+      "first_seen": "2026-12-21T15:02:51+00:00",
+      "title": "Pazarlama Müdürü"
     },
     "4503213277": {
       "first_seen": "2026-12-16T15:46:52+00:00",
@@ -22005,5 +22017,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-12-21T14:47:51+00:00"
+  "updated_at": "2026-12-21T15:02:51+00:00"
 }
