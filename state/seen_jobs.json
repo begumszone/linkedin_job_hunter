@@ -21708,9 +21708,21 @@
       "first_seen": "2026-12-21T13:03:06+00:00",
       "title": "Kurumsal İletişim ve Marka Müdürü"
     },
+    "4502888750": {
+      "first_seen": "2026-12-21T14:03:28+00:00",
+      "title": "Finance Supervisor"
+    },
     "4502892342": {
       "first_seen": "2026-12-21T13:19:25+00:00",
       "title": "Ataşehir Şube Finansal Danışman"
+    },
+    "4502895372": {
+      "first_seen": "2026-12-21T14:03:28+00:00",
+      "title": "Finance Manager - Tekirdağ"
+    },
+    "4502898100": {
+      "first_seen": "2026-12-21T14:03:28+00:00",
+      "title": "IAM System Engineer(Post Sales )"
     },
     "4502918633": {
       "first_seen": "2026-12-18T11:47:45+00:00",
@@ -21759,6 +21771,10 @@
     "4503079425": {
       "first_seen": "2026-12-16T16:49:13+00:00",
       "title": "IT Specialist"
+    },
+    "4503101061": {
+      "first_seen": "2026-12-21T14:03:28+00:00",
+      "title": "Embedded Security & Firmware Engineer (STM32 / Linux / MCUboot)"
     },
     "4503213277": {
       "first_seen": "2026-12-16T15:46:52+00:00",
@@ -21872,6 +21888,14 @@
       "first_seen": "2026-12-19T11:50:49+00:00",
       "title": "Trade Marketing Executive"
     },
+    "4504015432": {
+      "first_seen": "2026-12-21T14:03:28+00:00",
+      "title": "IT Infrastructure Manager - (Infrastructure / Cloud / Data Centre)"
+    },
+    "4504016509": {
+      "first_seen": "2026-12-21T14:03:28+00:00",
+      "title": "Senior Systems Engineer - (Infrastructure / Cloud / Data Centre)"
+    },
     "4504018416": {
       "first_seen": "2026-12-21T13:19:25+00:00",
       "title": "Marketing Admin Specialist"
@@ -21965,5 +21989,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-12-21T13:46:53+00:00"
+  "updated_at": "2026-12-21T14:03:28+00:00"
 }
