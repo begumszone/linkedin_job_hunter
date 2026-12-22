@@ -21848,9 +21848,17 @@
       "first_seen": "2026-12-21T19:34:23+00:00",
       "title": "Finans ve Finansal Raporlama Uzmanı"
     },
+    "4503154838": {
+      "first_seen": "2026-12-22T07:50:29+00:00",
+      "title": "Satış ve Pazarlama Müdürü"
+    },
     "4503155809": {
       "first_seen": "2026-12-22T07:22:46+00:00",
       "title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)"
+    },
+    "4503156894": {
+      "first_seen": "2026-12-22T07:50:29+00:00",
+      "title": "Sanallaştırma ve Bulut Sistemleri Mühendisi"
     },
     "4503157809": {
       "first_seen": "2026-12-22T07:03:30+00:00",
@@ -21863,6 +21871,10 @@
     "4503158695": {
       "first_seen": "2026-12-22T07:03:30+00:00",
       "title": "Finans Uzmanı"
+    },
+    "4503159670": {
+      "first_seen": "2026-12-22T07:50:29+00:00",
+      "title": "IT Saha Destek Personeli"
     },
     "4503160388": {
       "first_seen": "2026-12-22T05:38:27+00:00",
@@ -22125,5 +22137,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-12-22T07:33:14+00:00"
+  "updated_at": "2026-12-22T07:50:29+00:00"
 }
