@@ -22000,6 +22000,10 @@
       "first_seen": "2026-12-22T13:51:00+00:00",
       "title": "Budget & Reporting Supervisor"
     },
+    "4503504167": {
+      "first_seen": "2026-12-23T08:37:07+00:00",
+      "title": "Finansal güvence danışmanı"
+    },
     "4503505097": {
       "first_seen": "2026-12-22T13:04:56+00:00",
       "title": "Coğrafi Bilgi Sistemleri (CBS) Uzmanı"
@@ -22072,6 +22076,10 @@
       "first_seen": "2026-12-23T07:19:10+00:00",
       "title": "Dijital Pazarlama Uzmanı (Digital Marketing Specialist)"
     },
+    "4503581615": {
+      "first_seen": "2026-12-23T08:37:07+00:00",
+      "title": "Pazarlama Müdürü"
+    },
     "4503583454": {
       "first_seen": "2026-12-23T07:19:10+00:00",
       "title": "Finans Yöneticisi"
@@ -22080,9 +22088,17 @@
       "first_seen": "2026-12-23T07:19:10+00:00",
       "title": "Satış ve Pazarlama Uzmanı (Yurt İçi)"
     },
+    "4503586500": {
+      "first_seen": "2026-12-23T08:37:07+00:00",
+      "title": "Muhasebe ve Finans Uzmanları"
+    },
     "4503587280": {
       "first_seen": "2026-12-23T07:38:55+00:00",
       "title": "Finance Manager"
+    },
+    "4503587334": {
+      "first_seen": "2026-12-23T08:37:07+00:00",
+      "title": "Performans Pazarlama Yazarı"
     },
     "4503588095": {
       "first_seen": "2026-12-23T07:03:14+00:00",
@@ -22353,5 +22369,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-12-23T08:17:13+00:00"
+  "updated_at": "2026-12-23T08:37:07+00:00"
 }
