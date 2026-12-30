@@ -23320,6 +23320,10 @@
       "first_seen": "2026-12-30T14:48:13+00:00",
       "title": "Ticari Pazarlama Müdürü"
     },
+    "4505379701": {
+      "first_seen": "2026-12-30T19:47:28+00:00",
+      "title": "Finansal Danışman"
+    },
     "4505380192": {
       "first_seen": "2026-12-30T12:49:19+00:00",
       "title": "KURUMSAL FİNANSMAN MÜDÜRÜ"
@@ -23327,6 +23331,10 @@
     "4505380257": {
       "first_seen": "2026-12-30T14:48:13+00:00",
       "title": "Pazarlama Direktörü"
+    },
+    "4505399192": {
+      "first_seen": "2026-12-30T19:47:28+00:00",
+      "title": "Finans Uzmanı ( Nakit Yönetimi ve Hazine )"
     },
     "4505555845": {
       "first_seen": "2026-12-28T09:37:52+00:00",
@@ -23665,5 +23673,5 @@
       "title": "Medya Satış Pazarlama Uzmanı"
     }
   },
-  "updated_at": "2026-12-30T19:32:10+00:00"
+  "updated_at": "2026-12-30T19:47:28+00:00"
 }
